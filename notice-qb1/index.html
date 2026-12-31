@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Stalium</title>
+<style>
+  html, body { height: 100%; margin: 0; background: #100F0D; color: #FFFFFF; font: 400 17px/1.4 system-ui, sans-serif; }
+  main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; text-align: center; }
+  svg { width: 180px; height: auto; margin-bottom: 32px; }
+  p { margin: 6px 0; color: #DEE2E5; max-width: 30em; }
+  .msg { display: none; }
+  #gate[data-state="load"] .load, #gate[data-state="key"] .key, #gate[data-state="net"] .net { display: block; }
+</style>
+</head>
+<body>
+<main id="gate" data-state="load">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="278.57 202.93 632.96 161" fill="#FFFFFF" role="img" aria-label="Stalium AI"><title>Stalium AI</title><path d="M 411.49 255.03 C 410.45 252.62 409.41 250.21 408.37 247.79 C 406.58 247.17 404.75 246.54 402.89 245.9 C 402.08 247.76 401.26 249.66 400.42 251.6 C 401.54 254.16 402.65 256.71 403.76 259.25 C 405.66 259.77 407.52 260.28 409.34 260.78 C 410.07 258.83 410.79 256.91 411.49 255.03 M 413.55 280.86 C 412.47 278.37 411.38 275.88 410.29 273.38 C 408.44 273 406.54 272.62 404.61 272.22 C 403.78 274.43 402.93 276.69 402.07 278.98 C 403.24 281.64 404.41 284.28 405.57 286.92 C 407.54 287.16 409.47 287.39 411.36 287.63 C 412.11 285.33 412.84 283.07 413.55 280.86 M 415.82 309.21 C 414.68 306.64 413.55 304.06 412.41 301.47 C 410.48 301.39 408.52 301.31 406.51 301.22 C 405.65 303.84 404.79 306.51 403.89 309.24 C 405.12 311.99 406.35 314.73 407.57 317.46 C 409.62 317.37 411.63 317.27 413.59 317.18 C 414.34 314.47 415.09 311.82 415.82 309.21 M 394.37 236.86 C 393.24 234.27 392.1 231.66 390.97 229.06 C 388.86 228.2 386.71 227.31 384.52 226.41 C 383.47 228.21 382.41 230.05 381.32 231.94 C 382.54 234.71 383.76 237.47 384.98 240.23 C 387.22 241 389.42 241.75 391.57 242.49 C 392.52 240.58 393.45 238.7 394.37 236.86 M 399.11 264.45 C 397.32 260.38 395.52 256.29 393.72 252.19 C 390.39 251.2 386.96 250.19 383.39 249.13 C 381.66 252.45 379.88 255.88 378.03 259.42 C 380.06 263.95 382.08 268.46 384.09 272.95 C 387.8 273.61 391.37 274.24 394.81 274.86 C 396.29 271.29 397.72 267.82 399.11 264.45 M 400.75 293.55 C 398.88 289.32 396.99 285.08 395.09 280.82 C 391.62 280.31 388.02 279.78 384.28 279.22 C 382.47 283.24 380.6 287.4 378.66 291.71 C 380.8 296.42 382.94 301.11 385.06 305.79 C 388.96 305.85 392.7 305.9 396.3 305.96 C 397.84 301.69 399.32 297.55 400.75 293.55 M 398.89 326.14 C 397.57 323.25 396.26 320.34 394.94 317.42 C 392.53 317.53 390.06 317.64 387.52 317.75 C 386.33 320.94 385.11 324.2 383.85 327.54 C 385.29 330.66 386.72 333.78 388.16 336.88 C 390.76 336.51 393.29 336.15 395.77 335.8 C 396.83 332.51 397.87 329.29 398.89 326.14 M 374.72 216.02 C 373.48 213.2 372.24 210.38 370.99 207.55 C 368.5 206.37 365.95 205.17 363.34 203.93 C 361.98 205.64 360.6 207.38 359.19 209.16 C 360.54 212.18 361.88 215.2 363.23 218.2 C 365.91 219.3 368.54 220.37 371.09 221.42 C 372.33 219.58 373.54 217.78 374.72 216.02 M 379.16 245.01 C 377.2 240.59 375.22 236.14 373.23 231.68 C 369.27 230.24 365.16 228.74 360.88 227.18 C 358.61 230.39 356.27 233.71 353.83 237.16 C 356.09 242.13 358.34 247.07 360.58 251.98 C 365.06 253.12 369.36 254.21 373.5 255.26 C 375.45 251.73 377.34 248.31 379.16 245.01 M 379.83 275.36 C 377.75 270.75 375.67 266.13 373.57 261.48 C 369.39 260.54 365.04 259.57 360.5 258.55 C 358.09 262.54 355.59 266.68 352.99 270.98 C 355.39 276.17 357.78 281.34 360.16 286.48 C 364.93 286.95 369.49 287.41 373.87 287.84 C 375.93 283.54 377.91 279.38 379.83 275.36 M 380.57 309.29 C 378.38 304.49 376.17 299.67 373.95 294.83 C 369.52 294.53 364.89 294.22 360.07 293.9 C 357.5 298.85 354.82 303.99 352.03 309.34 C 354.59 314.79 357.15 320.2 359.69 325.58 C 364.77 325.21 369.63 324.84 374.29 324.5 C 376.46 319.24 378.55 314.17 380.57 309.29 M 376.65 348.38 C 375.09 345.06 373.53 341.73 371.96 338.39 C 368.83 338.83 365.61 339.27 362.29 339.73 C 360.55 343.75 358.76 347.88 356.93 352.12 C 358.66 355.73 360.38 359.34 362.11 362.93 C 365.55 362.09 368.89 361.28 372.13 360.5 C 373.68 356.36 375.18 352.32 376.65 348.38 M 351.06 220.52 C 349.61 217.31 348.15 214.09 346.68 210.87 C 343.51 209.56 340.24 208.22 336.89 206.84 C 335.01 208.84 333.08 210.89 331.1 212.99 C 332.7 216.47 334.3 219.95 335.89 223.41 C 339.37 224.6 342.75 225.76 346.04 226.88 C 347.75 224.71 349.43 222.59 351.06 220.52 M 355.24 253.98 C 352.93 248.93 350.6 243.84 348.26 238.73 C 343.15 237.22 337.82 235.64 332.24 233.99 C 329.02 237.86 325.67 241.89 322.18 246.09 C 324.91 251.88 327.62 257.62 330.32 263.34 C 336.23 264.39 341.88 265.41 347.28 266.37 C 350.04 262.08 352.69 257.96 355.24 253.98 M 354.47 289.7 C 352 284.4 349.52 279.08 347.02 273.73 C 341.55 272.92 335.81 272.07 329.8 271.18 C 326.3 276.14 322.64 281.32 318.82 286.73 C 321.76 292.82 324.68 298.88 327.59 304.9 C 334 305 340.1 305.09 345.91 305.18 C 348.88 299.81 351.73 294.65 354.47 289.7 M 347.62 330.89 C 345.85 327.2 344.08 323.5 342.3 319.78 C 338.36 319.96 334.29 320.14 330.08 320.33 C 327.67 324.49 325.18 328.79 322.62 333.21 C 324.61 337.27 326.6 341.32 328.58 345.34 C 332.98 344.72 337.23 344.12 341.34 343.53 C 343.5 339.2 345.59 334.99 347.62 330.89 M 319.52 226.52 C 317.77 222.79 316.01 219.05 314.25 215.29 C 310.02 213.83 305.67 212.32 301.17 210.77 C 298.44 213.18 295.63 215.67 292.72 218.22 C 294.7 222.33 296.66 226.43 298.61 230.5 C 303.32 231.79 307.88 233.04 312.29 234.25 C 314.77 231.6 317.18 229.03 319.52 226.52 M 316.03 264.95 C 314.14 261.01 312.25 257.06 310.35 253.1 C 305.75 252.16 300.98 251.2 296.06 250.2 C 293.03 253.41 289.91 256.73 286.68 260.16 C 288.83 264.51 290.96 268.85 293.08 273.17 C 298.27 273.8 303.27 274.41 308.09 275 C 310.82 271.55 313.46 268.2 316.03 264.95 M 311.99 309.43 C 309.95 305.27 307.9 301.1 305.84 296.91 C 300.78 296.7 295.54 296.47 290.09 296.24 C 286.71 300.5 283.2 304.92 279.57 309.49 C 281.92 314.12 284.26 318.73 286.59 323.31 C 292.34 323.04 297.87 322.77 303.2 322.51 C 306.22 318.01 309.15 313.65 311.99 309.43"/><path d="M 444.7 296.58 L 457.29 296.58 C 457.29 302.77 463.27 307.41 471 307.41 C 478.22 307.41 484 303.49 484 297.82 C 484 283.68 445.94 290.08 445.94 265.84 C 445.94 253.05 456.87 244.8 470.59 244.8 C 484.72 244.8 495.45 253.77 495.45 265.73 L 482.87 265.73 C 482.87 260.06 477.5 255.83 470.38 255.83 C 463.99 255.83 458.52 259.34 458.52 264.91 C 458.52 279.04 496.69 271.72 496.69 296.47 C 496.69 309.78 485.24 318.45 470.9 318.45 C 455.95 318.45 444.7 308.95 444.7 296.58 M 511.13 301.01 L 511.13 275.12 L 502.26 275.12 L 502.26 264.6 L 507.62 264.6 C 510.3 264.6 511.75 263.16 511.75 260.48 L 511.75 250.37 L 522.68 250.37 L 522.68 264.6 L 535.68 264.6 L 535.68 275.12 L 522.68 275.12 L 522.68 299.16 C 522.68 303.8 525.57 306.58 530.42 306.58 L 535.68 306.58 L 535.68 317.21 L 528.77 317.21 C 517.32 317.21 511.13 311.43 511.13 301.01 M 586.12 290.9 C 586.12 281.62 579.21 274.5 569.93 274.5 C 560.54 274.5 553.63 281.62 553.63 290.9 C 553.63 300.19 560.54 307.3 569.93 307.3 C 579.21 307.3 586.12 300.19 586.12 290.9 M 541.77 290.9 C 541.77 275.23 552.8 263.36 567.66 263.36 C 575.39 263.36 581.79 266.66 586.12 272.13 L 586.12 264.6 L 597.67 264.6 L 597.67 317.21 L 586.12 317.21 L 586.12 309.68 C 581.79 315.14 575.39 318.45 567.66 318.45 C 552.8 318.45 541.77 306.58 541.77 290.9 M 610.57 246.04 L 622.12 246.04 L 622.12 317.21 L 610.57 317.21 Z M 635.22 267.9 L 646.77 267.9 L 646.77 317.21 L 635.22 317.21 Z M 633.67 252.12 C 633.67 247.89 636.87 244.8 641 244.8 C 645.23 244.8 648.43 247.89 648.43 252.12 C 648.43 256.25 645.23 259.44 641 259.44 C 636.87 259.44 633.67 256.25 633.67 252.12 M 658.95 298.13 L 658.95 264.6 L 670.5 264.6 L 670.5 294.72 C 670.5 302.25 675.35 307.3 682.77 307.3 C 690.61 307.3 695.87 302.14 695.87 294.51 L 695.87 264.6 L 707.42 264.6 L 707.42 317.21 L 695.87 317.21 L 695.87 310.71 C 691.85 315.76 686.07 318.45 679.06 318.45 C 666.99 318.45 658.95 310.4 658.95 298.13 M 720.11 264.6 L 731.67 264.6 L 731.67 270.69 C 735.59 265.94 741.16 263.36 747.96 263.36 C 755.91 263.36 761.99 266.97 765.09 272.96 C 769.11 266.77 775.5 263.36 783.65 263.36 C 795.31 263.36 803.04 271.2 803.04 283.07 L 803.04 317.21 L 791.49 317.21 L 791.49 286.47 C 791.49 279.25 786.95 274.5 779.84 274.5 C 772.41 274.5 767.36 279.35 767.36 286.68 L 767.36 317.21 L 755.8 317.21 L 755.8 286.47 C 755.8 279.25 751.27 274.5 744.15 274.5 C 736.72 274.5 731.67 279.35 731.67 286.68 L 731.67 317.21 L 720.11 317.21 Z M 867.41 290.7 L 855.55 259.45 L 843.68 290.7 Z M 848.43 246.04 L 862.97 246.04 L 891.03 317.21 L 877.52 317.21 L 871.74 302.04 L 839.35 302.04 L 833.57 317.21 L 820.37 317.21 Z M 898.25 246.04 L 910.53 246.04 L 910.53 317.21 L 898.25 317.21 Z"/></svg>
+
+  <div class="msg load"><p>…</p></div>
+  <div class="msg key">
+    <p lang="uk">Відскануйте QR-код на роботі або в кейсі, щоб відкрити посібник.</p>
+    <p lang="fr">Scannez le QR code placé sur le robot ou dans sa mallette pour ouvrir le manuel.</p>
+    <p lang="en">Scan the QR code on the robot or in its case to open the manual.</p>
+  </div>
+  <div class="msg net">
+    <p lang="uk">Немає з'єднання. Перевірте доступ до інтернету та спробуйте ще раз.</p>
+    <p lang="fr">Pas de connexion. Vérifiez l'accès à Internet puis réessayez.</p>
+    <p lang="en">No connection. Check Internet access and try again.</p>
+  </div>
+</main>
+<script>// Runs in the browser, inlined in the public shell and in every decrypted page.
+// The robot's identifier and token are the part of the address after "#". A browser never sends
+// that part to the host of the pages; this script sends it to the fleet manager only.
+(function () {
+  var LANGS = ["uk","fr","en"];
+  var FALLBACK = "en";
+  var SLUG = "qb1";
+  var GATE = "https://fleet-dashboard.ahive.fr/v1/notice/qb1/open";
+
+  function params() {
+    var out = {};
+    location.hash.replace(/^#/, '').split('&').forEach(function (pair) {
+      var i = pair.indexOf('=');
+      if (i > 0) out[pair.slice(0, i)] = decodeURIComponent(pair.slice(i + 1));
+    });
+    return out;
+  }
+
+  function pickLanguage(asked) {
+    if (LANGS.indexOf(asked) >= 0) return asked;
+    var wanted = navigator.languages || [navigator.language || ''];
+    for (var i = 0; i < wanted.length; i++) {
+      var short = String(wanted[i]).slice(0, 2).toLowerCase();
+      if (LANGS.indexOf(short) >= 0) return short;
+    }
+    return FALLBACK;
+  }
+
+  function keyBytes(text) {
+    var b64 = text.replace(/-/g, '+').replace(/_/g, '/');
+    var raw = atob(b64 + '==='.slice((b64.length + 3) % 4));
+    var bytes = new Uint8Array(raw.length);
+    for (var i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+    return bytes;
+  }
+
+  function decrypt(keyBytes_, buf) {
+    return crypto.subtle
+      .importKey('raw', keyBytes_, 'AES-GCM', false, ['decrypt'])
+      .then(function (key) {
+        return crypto.subtle.decrypt({ name: 'AES-GCM', iv: buf.slice(0, 12) }, key, buf.slice(12));
+      });
+  }
+
+  function get(path) {
+    return fetch(path, { cache: 'no-cache' }).then(function (res) {
+      if (!res.ok) throw new Error('fetch');
+      return res.arrayBuffer();
+    }, function () {
+      throw new Error('fetch');
+    });
+  }
+
+  // The QR code carries one robot's identifier (v) and token (k). The fleet manager checks them,
+  // records the scan and answers with the key of the pages, or refuses a robot whose access is off.
+  var contentKey = null;
+  function unlock(p, lang) {
+    if (contentKey) return contentKey;
+    contentKey = fetch(GATE, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ vehicle: p.v, token: p.k, lang: lang }),
+      cache: 'no-store',
+      credentials: 'omit',
+      referrerPolicy: 'no-referrer'
+    }).then(function (res) {
+      return res;
+    }, function () {
+      // No answer at all (no network, fleet manager down): not the QR code's fault.
+      throw new Error('fetch');
+    }).then(function (res) {
+      if (res.status === 403 || res.status === 400 || res.status === 422) throw new Error('key');
+      if (!res.ok) throw new Error('fetch');
+      return res.json().then(function (body) { return keyBytes(body.key); });
+    });
+    contentKey.catch(function () { contentKey = null; });
+    return contentKey;
+  }
+
+  function fetchDecrypted(name, p, lang) {
+    return unlock(p, lang).then(function (key) {
+      return get('d/' + name + '.enc').then(function (buf) { return decrypt(key, buf); });
+    });
+  }
+
+  function fail(reason) {
+    var box = document.getElementById('gate');
+    if (box) box.setAttribute('data-state', reason);
+    else alert(reason === 'key' ? 'QR code not valid' : 'No connection');
+  }
+
+  function show(lang) {
+    var p = params();
+    if (!p.k || !p.v || !window.crypto || !crypto.subtle) return fail('key');
+    lang = pickLanguage(lang || p.l);
+    fetchDecrypted(lang + '.html', p, lang).then(
+      function (buf) {
+        history.replaceState(null, '', '#v=' + encodeURIComponent(p.v) + '&k=' + p.k + '&l=' + lang);
+        var html = new TextDecoder().decode(buf);
+        document.open();
+        document.write(html);
+        document.close();
+      },
+      function (err) {
+        fail(err && err.message === 'fetch' ? 'net' : 'key');
+      }
+    );
+  }
+
+  function downloadPdf(lang) {
+    var p = params();
+    fetchDecrypted(lang + '.pdf', p, lang).then(function (buf) {
+      var url = URL.createObjectURL(new Blob([buf], { type: 'application/pdf' }));
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = SLUG + '-manual-' + lang + '.pdf';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+    }, function () { fail('net'); });
+  }
+
+  window.notice = { show: show, downloadPdf: downloadPdf };
+
+  document.addEventListener('click', function (event) {
+    var el = event.target.closest ? event.target.closest('[data-lang],[data-pdf]') : null;
+    if (!el) return;
+    event.preventDefault();
+    if (el.hasAttribute('data-lang')) show(el.getAttribute('data-lang'));
+    else downloadPdf(el.getAttribute('data-pdf'));
+  });
+
+  if (document.getElementById('gate')) show();
+})();
+</script>
+</body>
+</html>
